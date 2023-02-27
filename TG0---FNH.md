@@ -12,6 +12,7 @@ Web/aplicativos móveis: voltados aos navegadores e aos dispositivos móveis.
 **App: Zaitt – Smart Store**
 
 **1. O problema ou oportunidade percebida;**
+
 Um dos principais problemas do aplicativo é a sua disponibilidade limitada. O Zaitt tem apenas algumas lojas físicas em algumas cidades do Brasil, o que torna difícil para a maioria dos consumidores experimentar o serviço. Além disso, o processo de registro no aplicativo pode ser complicado para alguns usuários, o que pode desencorajar o uso.
 
 Outro problema é a falta de variedade de produtos disponíveis. Como a rede ainda é pequena, nem todos os produtos que os consumidores podem querer comprar estão disponíveis na plataforma. Além disso, os preços dos produtos podem ser mais altos do que os praticados em outros supermercados.
@@ -20,11 +21,13 @@ Finalmente, houve relatos de problemas técnicos, como problemas de conexão com
 
 Apesar desses problemas, o conceito de supermercados autônomos com reconhecimento de imagem é uma tendência crescente em todo o mundo e pode representar o futuro das compras de supermercado. 
 
-**2. A razão ou justificativa para esta demanda; **
+**2. A razão ou justificativa para esta demanda;**
+
 A razão para a demanda foi justamente buscar por inovação, otimizar sua operação e melhorar a experiencia do consumidor.
 O Zaitt oferece uma experiência de compra inovadora e conveniente, permitindo que os consumidores façam compras rapidamente sem precisar passar pelo processo de checkout. Isso é especialmente atraente para pessoas ocupadas que desejam economizar tempo durante as compras. Além disso, o app usa tecnologia de reconhecimento de imagem para identificar produtos e preços, o que pode tornar a experiência de compra mais fácil e menos estressante para alguns consumidores. Também é atraente para aqueles que preferem fazer compras sem precisar interagir com outras pessoas ou aguardar na fila do caixa.
 
-**3. A descrição sucinta do produto de software que será produzido; **
+**3. A descrição sucinta do produto de software que será produzido;**
+
 O app atua juntamente com uma loja física de mercado. Zaitt é a primeira Rede autônoma de Smart Stores da América Latina. É livre de funcionários, de caixas e livre de filas, funciona 24 horas por dia e sete dias por semana. 
 
 Os usuários do Zaitt podem escanear os produtos com seus smartphones enquanto fazem compras e, em seguida, pagar pelos itens automaticamente através do aplicativo, sem precisar esperar na fila do caixa. O aplicativo também oferece promoções e descontos exclusivos aos usuários.
@@ -33,7 +36,8 @@ Os usuários do Zaitt podem escanear os produtos com seus smartphones enquanto f
 - Pague pelo app. 
 
 
-**4. Identifique os clientes, usuários e demais envolvidos/impactados com o produto; **
+**4. Identifique os clientes, usuários e demais envolvidos/impactados com o produto;**
+
 Os clientes do Zaitt são os usuários do aplicativo que fazem compras em suas lojas físicas. 
 A maioria de seus clientes buscam por agilidade, praticidade e rapidez, por isso optam por essa maneira de fazer compras.
 Alguns clientes podem estar interessados em experimentar uma nova forma de comprar, usando tecnologia de reconhecimento de imagem para fazer compras sem precisar passar pelo caixa. 
@@ -41,6 +45,7 @@ Os demais envolvidos/impactados pelo Zaitt incluem os funcionários das lojas da
 Além disso, os fornecedores de produtos que são vendidos nas lojas da rede podem ser afetados pelo modelo de negócios do Zaitt, que pode exigir ajustes na forma como os produtos são embalados e rotulados para serem reconhecidos pelo aplicativo.
 
 **5. Identifique os principais critérios de qualidade para o produto;**
+
 - Confiabilidade: o aplicativo deve ser confiável e garantir que os produtos sejam identificados corretamente, que as cobranças sejam precisas e que os usuários possam realizar transações financeiras seguras.
 - Usabilidade: o aplicativo deve ser fácil de usar e intuitivo, mesmo para aqueles que não estão familiarizados com tecnologia de reconhecimento de imagem.
 - Disponibilidade: o aplicativo e a rede de lojas físicas devem estar disponíveis e acessíveis aos usuários em áreas geográficas estratégicas.
@@ -49,7 +54,8 @@ Além disso, os fornecedores de produtos que são vendidos nas lojas da rede pod
 - Segurança: o aplicativo deve garantir a segurança dos dados dos usuários e proteger contra fraudes e outras atividades maliciosas.
 - Suporte ao cliente: o aplicativo deve ter um bom suporte ao cliente para ajudar os usuários com problemas técnicos ou outras questões que possam surgir durante o uso do aplicativo.
 
-**6. Avalie os riscos (relacionados à não entrega, falhas e de desenvolvimento). **
+**6. Avalie os riscos (relacionados à não entrega, falhas e de desenvolvimento).**
+
 - Problemas técnicos: o aplicativo Zaitt depende de tecnologia de reconhecimento de imagem e outras tecnologias avançadas, o que pode resultar em problemas técnicos que afetam a usabilidade do aplicativo.
 - Integração com o estoque: o aplicativo precisa estar integrado com o estoque das lojas físicas da rede Zaitt para garantir que os produtos estejam disponíveis para compra e que as informações sobre os preços e a disponibilidade dos produtos sejam precisas.
 - Logística de entrega: a rede Zaitt oferece entregas em domicílio para alguns produtos, o que pode apresentar riscos associados à logística de entrega e à qualidade dos produtos entregues.
@@ -57,7 +63,3 @@ Além disso, os fornecedores de produtos que são vendidos nas lojas da rede pod
 - Segurança dos dados: o aplicativo precisa garantir a segurança dos dados dos usuários, incluindo informações de pagamento e outras informações pessoais.
 - Atrasos na entrega: problemas com a disponibilidade dos produtos ou problemas com a logística de entrega podem resultar em atrasos na entrega dos produtos, o que pode afetar a satisfação dos usuários.
 - Erros de precificação: o aplicativo depende da tecnologia de reconhecimento de imagem para identificar os produtos e seus preços, o que pode resultar em erros de precificação e outros problemas associados.
-
-
-
-+
