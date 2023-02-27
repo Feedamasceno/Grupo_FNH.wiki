@@ -4,14 +4,14 @@
 
 ![](https://www.startse.com/_next/image/?url=https%3A%2F%2Fstartse-uploader.s3.us-east-2.amazonaws.com%2Fsmall_Zaitt_vila_nova_conceicao_2d80d4187e.jpg&w=1920&q=75)
 
-**Descreva a demanda de desenvolvimento de software que seu grupo pretende refletir durante a disciplina. **
+**Descreva a demanda de desenvolvimento de software que seu grupo pretende refletir durante a disciplina.**
 
 **Tipos de Software (ponto de vista da engenharia de software)**
 Web/aplicativos móveis: voltados aos navegadores e aos dispositivos móveis.
 
 **App: Zaitt – Smart Store**
 
-**1. O problema ou oportunidade percebida; **
+**1. O problema ou oportunidade percebida;**
 Um dos principais problemas do aplicativo é a sua disponibilidade limitada. O Zaitt tem apenas algumas lojas físicas em algumas cidades do Brasil, o que torna difícil para a maioria dos consumidores experimentar o serviço. Além disso, o processo de registro no aplicativo pode ser complicado para alguns usuários, o que pode desencorajar o uso.
 
 Outro problema é a falta de variedade de produtos disponíveis. Como a rede ainda é pequena, nem todos os produtos que os consumidores podem querer comprar estão disponíveis na plataforma. Além disso, os preços dos produtos podem ser mais altos do que os praticados em outros supermercados.
