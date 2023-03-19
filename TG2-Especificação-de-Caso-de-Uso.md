@@ -1,0 +1,1 @@
+[Especificação de Caso de Uso](https://docs.google.com/spreadsheets/d/19WmsrT4wMuLCG-IFnDkX-ANWfVSaN-51/edit#gid=1413307730)
