@@ -2,4 +2,4 @@ Diagrama de Caso de Uso - App Zaitt
 
 
 
-![DiagramaCasoDeUso](https://user-images.githubusercontent.com/114451502/224692924-768e29c3-3329-4977-9e31-c38324098d1f.PNG)
+![DiagramaCasoDeUso_TG1](https://user-images.githubusercontent.com/114451502/226317054-c8482f1a-a545-4b37-857d-b5d3d19f01f5.PNG)
